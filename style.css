@@ -1,12 +1,12 @@
 :root {
   color-scheme: dark;
   --paper: #17151b;
-  --ink: #f4ece2;
-  --muted: #c4b8b2;
+  --ink: #fff8ef;
+  --muted: #eee3df;
   --carmine: #c93640;
   --rose: #ff8a80;
   --gold: #ffda83;
-  --light-red: #ff8178;
+  --light-red: #ff9a8e;
   --line: #584352;
   --serif: "Bodoni MT", Didot, "Times New Roman", serif;
   --lattice:
